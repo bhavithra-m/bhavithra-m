@@ -1,3 +1,6 @@
+[index.html](https://github.com/user-attachments/files/36452972/index.html)
+[Bhavithra_M_Resume_2026.pdf](https://github.com/user-attachments/files/36452971/Bhavithra_M_Resume_2026.pdf)
+[Bhavithra_M_Resume_2026.pdf](https://github.com/user-attachments/files/36452939/Bhavithra_M_Resume_2026.pdf)
 ### Hi, I'm Bhavithra 👋
 
 **Staff Technical Writer** in Chennai, India. I write product, API and developer documentation, and I've spent 10+ years turning engineering detail into guides, tutorials and courses people actually use.
