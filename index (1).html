@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bhavithra M &#183; Staff Technical Writer</title>
+<meta name="description" content="Portfolio of Bhavithra M, Staff Technical Writer: product, API and developer documentation, video tutorials and e-learning.">
+<style>
+  :root { --bg:#f7f9fb; --card:#fff; --ink:#18212b; --muted:#5b6673; --accent:#1a8fc9; --accent-soft:#e4f3fb; --rule:#e3e9ef; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f151b; --card:#17212a; --ink:#e7edf3; --muted:#9aa8b5; --accent:#4cb3e6; --accent-soft:#16303f; --rule:#25313c; }
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family:system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .wrap { max-width:980px; margin:0 auto; padding:0 24px; }
+
+  nav { position:sticky; top:0; z-index:10; background:var(--bg); border-bottom:1px solid var(--rule); }
+  nav .wrap { display:flex; justify-content:space-between; align-items:center; height:58px; }
+  nav .logo { font-weight:800; color:var(--ink); }
+  nav ul { list-style:none; display:flex; gap:22px; margin:0; padding:0; font-size:.93rem; }
+  nav ul a { color:var(--muted); }
+  @media (max-width:640px) { nav ul { display:none; } }
+
+  .hero { padding:96px 0 72px; }
+  .eyebrow { color:var(--accent); font-weight:600; letter-spacing:.08em; text-transform:uppercase; font-size:.82rem; }
+  .hero h1 { font-size:clamp(2.4rem, 6vw, 3.8rem); line-height:1.08; margin:.3em 0 .35em; font-weight:800; letter-spacing:-.02em; }
+  .hero p { font-size:1.15rem; color:var(--muted); max-width:640px; margin:0 0 28px; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  .btn { display:inline-block; padding:11px 20px; border-radius:8px; font-weight:600; font-size:.95rem; }
+  .btn.primary { background:var(--accent); color:#fff; }
+  .btn.ghost { border:1px solid var(--rule); color:var(--ink); background:var(--card); }
+  .btn:hover { text-decoration:none; filter:brightness(1.05); }
+
+  .stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(160px,1fr)); gap:14px; margin-top:56px; }
+  .stat { background:var(--card); border:1px solid var(--rule); border-radius:12px; padding:18px 20px; }
+  .stat b { display:block; font-size:1.7rem; font-weight:800; }
+  .stat span { color:var(--muted); font-size:.9rem; }
+
+  section { padding:64px 0; border-top:1px solid var(--rule); }
+  h2 { font-size:1.75rem; margin:0 0 8px; letter-spacing:-.01em; }
+  .lead { color:var(--muted); margin:0 0 32px; max-width:680px; }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(270px,1fr)); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--rule); border-radius:14px; padding:22px; display:flex; flex-direction:column; }
+  .card .tag { align-self:flex-start; background:var(--accent-soft); color:var(--accent); font-size:.75rem; font-weight:600; padding:3px 10px; border-radius:99px; }
+  .card h3 { margin:12px 0 6px; font-size:1.08rem; }
+  .card p { color:var(--muted); font-size:.94rem; margin:0 0 16px; flex:1; }
+  .card a.more { font-weight:600; font-size:.92rem; }
+
+  .timeline { position:relative; margin-left:8px; padding-left:28px; border-left:2px solid var(--rule); }
+  .tl { position:relative; margin-bottom:30px; }
+  .tl::before { content:""; position:absolute; left:-36px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--accent); border:3px solid var(--bg); }
+  .tl .when { color:var(--muted); font-size:.86rem; font-weight:500; }
+  .tl h3 { margin:2px 0 4px; font-size:1.08rem; }
+  .tl h3 span { color:var(--muted); font-weight:500; }
+  .tl ul { margin:6px 0 0; padding-left:18px; color:var(--muted); font-size:.95rem; }
+
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chip { background:var(--card); border:1px solid var(--rule); border-radius:99px; padding:6px 14px; font-size:.9rem; }
+  .skill-group { margin-bottom:22px; }
+  .skill-group h4 { margin:0 0 10px; font-size:.82rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+
+  .contact-box { background:var(--card); border:1px solid var(--rule); border-radius:16px; padding:36px; text-align:center; }
+  .contact-box p { color:var(--muted); max-width:520px; margin:0 auto 22px; }
+  .contact-box .btns { justify-content:center; }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding:32px 0 48px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Bhavithra M</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#ai">AI</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">Staff Technical Writer &#183; Chennai, India</div>
+    <h1>I make complex products easy to understand.</h1>
+    <p>I write product, API and developer documentation for SaaS billing software, and I've spent
+       10+ years turning engineering detail into guides, tutorials and courses people actually use.
+       Lately, I build AI agents that draft and fact-check docs.</p>
+    <div class="btns">
+      <a class="btn primary" href="#work">See my work</a>
+      <a class="btn ghost" href="Bhavithra_M_Resume_2026.pdf" download>Download r&#233;sum&#233;</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>10+</b><span>years in tech comms &amp; instructional design</span></div>
+      <div class="stat"><b>25%</b><span>fewer support tickets after doc overhaul</span></div>
+      <div class="stat"><b>100+</b><span>commits co-authored with AI (Cursor)</span></div>
+      <div class="stat"><b>10</b><span>years teaching engineering</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="lead">A sample of what I write and build. Each card links to a public page or a writing sample.</p>
+    <div class="grid">
+<!-- Work samples: copy a card to add one; add <a class="more" href="URL">View &rarr;</a> for a link. -->
+      <article class="card">
+        <span class="tag">Product docs</span>
+        <h3>Chargebee Documentation</h3>
+        <p>Product guides and Knowledge Base articles for billing, subscriptions and payments, written and maintained as docs-as-code.</p>
+        <a class="more" href="https://www.chargebee.com/docs" target="_blank" rel="noopener">View the docs &rarr;</a>
+      </article>
+      <article class="card">
+        <span class="tag">API docs</span>
+        <h3>API reference & integration guides</h3>
+        <p>Reference guides and interactive Swagger/Postman docs that let developers try calls straight from the page.</p>
+        
+      </article>
+      <article class="card">
+        <span class="tag">Video</span>
+        <h3>Video tutorials & webinars</h3>
+        <p>Short walkthroughs and webinars that show users how to set up and get value from product features.</p>
+        
+      </article>
+      <article class="card">
+        <span class="tag">Security</span>
+        <h3>Zero-day disclosures & blogs</h3>
+        <p>Vulnerability write-ups, case studies and technical blogs produced with pentesters at Cyber Security Works.</p>
+        
+      </article>
+      <article class="card">
+        <span class="tag">E-learning</span>
+        <h3>Medical-coding e-learning</h3>
+        <p>Adobe Captivate modules for CPC training and Vyond explainers on anatomy concepts such as TOF and CVA.</p>
+        
+      </article>
+      <article class="card">
+        <span class="tag">Instructional design</span>
+        <h3>VMware & Juniper ILT courses</h3>
+        <p>Storyboards, instructor-led courses and lab guides for enterprise networking and virtualization training.</p>
+        
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <h2>AI &amp; automation</h2>
+    <p class="lead">I treat AI as a teammate with guardrails: agents draft, code verifies, and a writer decides what ships.</p>
+    <div class="grid">
+      <article class="card"><span class="tag">Agent &#183; co-built</span><h3>Docs-drafting agent</h3>
+        <p>Takes a ticket, screenshot, video or PR diff. It checks what's already documented, picks product docs or the Knowledge Base, drafts to house templates and opens a pull request. Runs from Cursor, Claude Code and Wingman.</p></article>
+      <article class="card"><span class="tag">Agent &#183; co-built</span><h3>Fact-check agent</h3>
+        <p>Splits a draft into individual claims and checks each against Chargebee's source code. It reports each claim as confirmed, contradicted or a gap, using a product-to-repository map that covers 9 products and 50+ repos.</p></article>
+      <article class="card"><span class="tag">AI review &#183; set up</span><h3>CodeRabbit review on every docs PR</h3>
+        <p>Configured CodeRabbit to review every content pull request, drafts included, against our drafting rules, so writers get feedback early. It checks claims against 10 product code repositories, each limited to its own product's docs.</p></article>
+      <article class="card"><span class="tag">Standards</span><h3>Style guide as agent instructions</h3>
+        <p>House style, terminology, MDX components and templates written as agent skills, so every AI draft follows the same standards as a human one.</p></article>
+      <article class="card"><span class="tag">Daily workflow</span><h3>Reviewing AI pull requests</h3>
+        <p>I review and merge drafts from the Wingman, Codex and doc-tester agents (20+ in Q4 2026) and write alongside Cursor, with 100+ co-authored commits.</p></article>
+    </div>
+    <div class="skill-group" style="margin-top:28px"><h4>AI tools I use</h4><div class="chips">
+      <span class="chip">Claude &amp; Claude Code</span><span class="chip">Cursor</span><span class="chip">CodeRabbit</span><span class="chip">ChatGPT &amp; Codex</span>
+      <span class="chip">GitHub Copilot</span><span class="chip">Gemini</span><span class="chip">Notion AI</span>
+      <span class="chip">Wingman</span><span class="chip">n8n</span><span class="chip">Zapier</span>
+      <span class="chip">Agent skills (AGENTS.md / SKILL.md)</span><span class="chip">Prompt design</span></div></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">From the classroom to instructional design to developer docs.</p>
+    <div class="timeline">
+      <div class="tl">
+        <div class="when">Apr 2021 &#8211; Present</div>
+        <h3>Staff Technical Writer <span>&#183; Chargebee Technologies</span></h3>
+        <ul>
+          <li>User guides and Knowledge Base articles for billing and subscription workflows, cutting support tickets by 25%.</li>
+          <li>API reference and interactive docs built with Swagger and Postman.</li>
+          <li>Docs-as-code: MDX, Git and GitHub pull requests with automated validation.</li>
+          <li>Co-built AI agents that draft docs and fact-check them against source code.</li>
+          <li>Set up CodeRabbit AI review on every docs PR, checking against 10 product code repositories.</li>
+          <li>Usability studies, documentation standards, video tutorials and webinars.</li>
+        </ul>
+      </div>
+      <div class="tl">
+        <div class="when">Jul 2020 &#8211; Mar 2021</div>
+        <h3>Technical Writer <span>&#183; Cyber Security Works</span></h3>
+        <ul><li>Zero-day vulnerability disclosures, case studies and technical blogs, written with pentesters and security analysts.</li></ul>
+      </div>
+      <div class="tl">
+        <div class="when">Aug 2018 &#8211; Jun 2020</div>
+        <h3>Senior Executive &#8211; Content Developer <span>&#183; AGS Health</span></h3>
+        <ul><li>Medical-coding training: Captivate e-learning, Vyond explainers, ICD-10/CPT update flyers and LMS content.</li></ul>
+      </div>
+      <div class="tl">
+        <div class="when">Jul 2016 &#8211; Aug 2018</div>
+        <h3>Instructional Designer <span>&#183; Origin Learning Solutions</span></h3>
+        <ul><li>Storyboards, ILT courses and labs for VMware, Juniper and Salesforce CRM training.</li></ul>
+      </div>
+      <div class="tl">
+        <div class="when">Jun 2006 &#8211; Jun 2016</div>
+        <h3>Assistant Professor <span>&#183; Loyola Institute of Technology</span></h3>
+        <ul><li>Lecturer to Assistant HOD, Electronics &amp; Communication; helped secure PG programme accreditation.</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills &amp; tools</h2>
+    <p class="lead">M.E. Embedded System Technologies (CEG, Anna University) &#183; Lean Six Sigma Yellow Belt</p>
+    <div class="skill-group"><h4>Documentation</h4><div class="chips">
+      <span class="chip">User guides</span><span class="chip">API reference</span><span class="chip">Developer guides</span>
+      <span class="chip">Knowledge Base</span><span class="chip">Video tutorials</span><span class="chip">E-learning</span><span class="chip">Case studies</span></div></div>
+    <div class="skill-group"><h4>Tools</h4><div class="chips">
+      <span class="chip">Markdown / MDX</span><span class="chip">Git &amp; GitHub</span><span class="chip">Swagger / OpenAPI</span>
+      <span class="chip">Postman</span><span class="chip">Articulate Storyline 360</span><span class="chip">Adobe Captivate</span>
+      <span class="chip">Vyond</span><span class="chip">WordPress</span></div></div>
+    <div class="skill-group"><h4>Methods</h4><div class="chips">
+      <span class="chip">Usability testing</span><span class="chip">Information architecture</span><span class="chip">Style guides</span>
+      <span class="chip">SME interviews</span><span class="chip">Instructional design</span></div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box">
+      <h2>Let's talk</h2>
+      <p>Open to conversations about documentation, developer experience and content strategy.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:bhavithrajohn@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/bhavithra-john-739014124">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/bhavithra-m">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>&#169; 2026 Bhavithra M</footer>
+
+</body>
+</html>
