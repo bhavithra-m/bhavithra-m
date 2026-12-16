@@ -1,4 +1,3 @@
-[index.html](https://github.com/user-attachments/files/36454064/index.html)
 ### Hi, I'm Bhavithra 👋
 
 **Staff Technical Writer** in Chennai, India. I write product, API and developer documentation, and I've spent 10+ years turning engineering detail into guides, tutorials and courses people actually use.
