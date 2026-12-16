@@ -10,7 +10,7 @@
 - 🎓 M.E. Embedded System Technologies; 10 years teaching engineering before tech writing
 - 📫 Reach me at **bhavithrajohn@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/bhavithra-john-739014124)
 
-🌐 **Portfolio:** [bhavithra-m.github.io](https://bhavithra-m.github.io)
+🌐 **Portfolio:** [bhavithra-m.github.io](https://bhavithra-m.github.io/bhavithra-m/)
 
 ---
 
